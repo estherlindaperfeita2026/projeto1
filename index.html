@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Consulta Cep</title>
+
+</head>
+<body>
+    <div class="container">
+        <h1>Consulta de CEP</h1>
+
+        <input type="text" id="cepInput" placeholder="Digite o CEP (ex: 01001000)">
+        
+        <div class="buttons">
+            <button class="btn-buscar" onclick="buscarCEP()">Buscar</button>
+            <button class="btn-limpar" onclick="limparCampo()">Limpar</button>
+        </div>
+
+        <div id="resultado"></div>
+
+    </div>   
+    <script src="index.js"></script>
+</body>
+</html>
